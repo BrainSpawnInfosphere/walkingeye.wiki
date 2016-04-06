@@ -1,6 +1,8 @@
-There are various interfaces for the processes to communicate on.
+There are various processes running and these processes talk to each other through multiple interfaces.
 
-Messages:
+[[https://github.com/walchko/soccer2/blob/master/pics/Robot.png|alt=Robot]]
+
+A list of the interfaces is below:
 
 | Header | Format                                 |
 |--------|----------------------------------------|
@@ -14,3 +16,5 @@ Messages:
 |sensor  | {header,[imu], ...}                    |
 |image   | {header,image}                         |
 |pose    | {x,y,heading}                          |
+
+These are all passed as Python Dictionaries.
