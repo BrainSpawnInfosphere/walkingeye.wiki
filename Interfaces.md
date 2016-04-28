@@ -1,6 +1,6 @@
 There are various processes running and these processes talk to each other through multiple interfaces.
 
-[[https://github.com/walchko/soccer2/blob/master/pics/Robot.png|alt=Robot]]
+[[https://github.com/walchko/soccer2/blob/master/pics/Robot_Processes.png|alt=Robot]]
 
 My system draws from messages defined by [ROS](www.ros.org). A list of the interfaces is below:
 
