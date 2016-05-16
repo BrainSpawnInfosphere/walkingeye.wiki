@@ -2,6 +2,13 @@ The system is setup to run using multiple process. This adds flexibility and mod
 
 [[https://github.com/walchko/soccer2/blob/master/pics/Robot_Processes.png|alt=Robot]]
 
+The above diagram shows the current processes done or under development. They are connected by a messaging system: 
+
+* **P**: publisher
+* **S**: subscriber
+* **I**: a simple TCP/IP interface usually to the internet
+* **V**: service
+
 This architecture allows processes to be run or stopped without the entire system going down. This also adds a degree of robustness, since a process that crashes doesn't kill the entire system.
 
 ## Processes
