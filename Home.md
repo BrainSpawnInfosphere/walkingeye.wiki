@@ -15,9 +15,11 @@ This is my long running hobby. Goals:
 
 Robot:
 
-* has a simple sense of personality
+* has a simple personality
 * can sense world around it
    * recognize certain people
+   * nearby objects
+   * floor (so it doesn't fall down stairs)
 * can sense itself
    * hunger (power)
    * orientation 
