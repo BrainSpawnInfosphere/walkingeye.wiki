@@ -1,4 +1,4 @@
-Here is a parts list of **key components** that I am using. I am not listing wires, bread boards, cables, etc. Also note, I have rounded up the costs (i.e., $4.95 -> $5).
+Here is a parts list of **key components** that I am using. I am not listing wires, bread boards, cables, etc. Also note, I have rounded up the costs (i.e., $4.95 => $5).
 
 | Part | Source | Number | Item Cost | Sum | Notes |
 | ---  | ---    | ---    | ---       | --- | ---   |
