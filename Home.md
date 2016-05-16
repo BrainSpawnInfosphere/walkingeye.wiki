@@ -2,6 +2,30 @@
 
 Welcome to the wiki!
 
+## Overview
+
+This is my long running hobby. Goals:
+
+* practice computer vision
+* learn about SLAM
+* remember how to do inertial navigation
+* play with some machine learning
+
+## Goals
+
+Robot can:
+
+* has a simple sense of personnality
+* sense world around it
+   * recognize certain people
+* sense itself
+   * hunger (power)
+   * orientation 
+* can navigate from one location to another
+* can interact with a person
+   * listen/talk
+   * lights/LCD colors mean different things
+
 ## Quick Start
 
 This software is composed of individual programs (processes) that perform specific functions. They are tied together through a series of publish and subscribe messaging queues which use ZeroMQ (a serverless message system).
