@@ -13,15 +13,17 @@ This is my long running hobby. Goals:
 
 ## Goals
 
-Robot can:
+Robot:
 
-* has a simple sense of personnality
-* sense world around it
+* has a simple sense of personality
+* can sense world around it
    * recognize certain people
-* sense itself
+* can sense itself
    * hunger (power)
    * orientation 
 * can navigate from one location to another
+   * determine how far it has traveled 
+   * builds a map of where it has been
 * can interact with a person
    * listen/talk
    * lights/LCD colors mean different things
