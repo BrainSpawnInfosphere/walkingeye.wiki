@@ -7,7 +7,7 @@ This architecture allows processes to be run or stopped without the entire syste
 ## Processes
 
 * **Hardware** - controls motors, leds, servos, etc
-* **Camera** - publishes images from USB camera, streams base64 encoded images
+* **Video** - was Camera, publishes images from USB camera, streams base64 encoded images
 * **Video Odemetry** - processes images and estimates odometry
 * **Audio** - handles voice interactions and sound effects
 * **Joystick** - allows the user to send commands via a PS4 controller
